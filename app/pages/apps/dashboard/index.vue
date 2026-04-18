@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { f } from 'vue-router/dist/router-CWoNjPRp.mjs';
+
 
 definePageMeta({ 
     layout: "dashboard",
@@ -8,15 +8,7 @@ definePageMeta({
 </script>
 
 <template>
-    <h2 class="text-5xl 
-    text-center 
-    my-1 mx-auto 
-    font-bold 
-    text-gray-100 
-    p-50
-    text-gradient 
-    cursor-pointer 
-    hover:opacity-80">
+    <h2 class="text-5xl font-bold text-center mt-20">
 
     Hello from index.vue file
     
